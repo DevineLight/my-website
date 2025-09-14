@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>[Site Name] — Short Tagline</title>
+  <meta name="description" content="Short description of site." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="/">[Site Name]</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" role="main">
+    <section class="hero">
+      <div class="container">
+        <h1>We build clear, useful websites.</h1>
+        <p class="lead">Short sentence that explains what you do and who you help.</p>
+        <a class="btn-primary" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="services" class="cards container">
+      <article class="card">
+        <h3>Design</h3>
+        <p>Clear visual design and UX that converts.</p>
+      </article>
+      <article class="card">
+        <h3>Development</h3>
+        <p>Responsive HTML/CSS and small JS for interactions.</p>
+      </article>
+      <article class="card">
+        <h3>Deploy</h3>
+        <p>We publish to GitHub Pages or Netlify.</p>
+      </article>
+    </section>
+
+    <section id="portfolio" class="container">
+      <h2>Featured work</h2>
+      <div class="grid">
+        <div class="work-card"><img src="images/placeholder1.jpg" alt="Project 1"><h4>Project 1</h4></div>
+        <div class="work-card"><img src="images/placeholder2.jpg" alt="Project 2"><h4>Project 2</h4></div>
+        <div class="work-card"><img src="images/placeholder3.jpg" alt="Project 3"><h4>Project 3</h4></div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <!-- Netlify-friendly form (works locally but needs deployment to capture submissions) -->
+      <form name="contact" method="POST" data-netlify="true" netlify>
+        <input type="hidden" name="form-name" value="contact">
+        <label>
+          Name
+          <input name="name" required>
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" required></textarea>
+        </label>
+        <button type="submit" class="btn-primary">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> [Site Name]. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+cd a:\my-website
+git init
+git add .
+git commit -m "Initial commit"
